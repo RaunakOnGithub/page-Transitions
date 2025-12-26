@@ -1,0 +1,85 @@
+/* A very basic CSS reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: "Google Sans Flex", sans-serif;
+    background-color: #f3f3f0;
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+}
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100vw;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2em;
+    z-index: 1;
+}
+.nav-items{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2em;
+    cursor: pointer;
+}
+.hero{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.hero h1{
+    font-size: 7vw;
+    font-weight: 700;
+    user-select: none;
+    line-height: 90%;
+    letter-spacing: 0.29px;
+
+
+}
+.transitions {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.transition-row {
+    flex: 1;
+    display: flex;
+}
+
+.transition-row.row-1 .block {
+    transform-origin: top;
+}
+
+.transition-row.row-2 .block {
+    transform-origin: bottom;
+}
+
+.block {
+    flex: 1;
+    background-color: #CDD12F;
+    transform: scaleY(1);
+    will-change: transform;
+    outline: 1px solid #CDD12F;
+}
