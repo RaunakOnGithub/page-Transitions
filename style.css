@@ -78,8 +78,9 @@ nav{
 
 .block {
     flex: 1;
-    background-color: #CDD12F;
+    background-color: #a8dadc;
     transform: scaleY(1);
     will-change: transform;
-    outline: 1px solid #CDD12F;
+    outline: 1px solid #a8dadc;
+
 }
